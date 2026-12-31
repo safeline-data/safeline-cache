@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAFELINE</title>
+</head>
+<body>
+  <h1>SAFELINE</h1>
+  <p id="estado">Cargando partidos...</p>
+  <pre id="salida"></pre>
+  <script>
+    fetch('./partidos.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('estado').textContent = 'Datos cargados';
+        document.getElementById('salida').textContent = JSON.stringify(data, null, 2);
+      })
+      .catch(() => {
+        document.getElementById('estado').textContent = 'Cartelera no disponible';
+      });
+  </script>
+</body>
+</html>
