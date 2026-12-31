@@ -2,19 +2,18 @@ name: Actualizar partidos
 on:
   schedule:
     - cron: "0 11 * * *"
-      timezone: "Europe/Madrid"
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
-  actualizar:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/update_partidos.py
+      - run: python update_partidos.py
       - run: |
           git config user.name "safeline-bot"
           git config user.email "actions@users.noreply.github.com"
