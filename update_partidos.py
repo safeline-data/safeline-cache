@@ -194,8 +194,9 @@ def main():
         viejo = []
     salida += [p for p in viejo if p.get("div") in fallidas and p["inicio"][:10] >= f"{ahora:%Y-%m-%d}"]
     if not salida:
-        sys.exit("Sin partidos nuevos, se conserva la caché.")
-    with open("partidos.json", "w", encoding="utf-8") as f:
+        print("Sin partidos nuevos, se conserva la caché.")
+             sys.exit(0)
+         with open("partidos.json", "w", encoding="utf-8") as f:
         json.dump({"actualizado": ahora.isoformat(timespec="minutes"), "partidos": salida[:MAX]}, f, ensure_ascii=False, indent=1)
     print(len(salida[:MAX]), "partidos guardados")
 
