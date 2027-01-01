@@ -1,1 +1,581 @@
-
+{
+ "actualizado": "2027-01-01T12:37+01:00",
+ "partidos": [
+  {
+   "id": "E0-20270101-Leeds-Everton",
+   "div": "E0",
+   "inicio": "2027-01-01T21:00:00+01:00",
+   "nota": "Muestra: H2H parcial (4). Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "01/01 21:00 · Leeds (5º) vs Everton (14º)",
+    "Total de Goles": "<2.5 · 100% (4/4)",
+    "Intervalo de Goles": "1-2 goles · 100% (4/4)",
+    "Goles 1T": ">0.5 · 50% (2/4) · fuera de safe line",
+    "Remates Local": ">7.5 · 100% (4/4)",
+    "Remates Visitante": ">6.5 · 100% (4/4)",
+    "Handicap": "A favor de Everton +1.5 · 100% (4/4)",
+    "Ambos marcan": "Sí 50% (2/4) · fuera de safe line",
+    "mercado": "Goles <2.5 · 100% (4/4); Córners >7.5 · 100% (4/4)"
+   }
+  },
+  {
+   "id": "E0-20270102-Brighton-Man_United",
+   "div": "E0",
+   "inicio": "2027-01-02T13:30:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 13:30 · Brighton (3º) vs Man United (15º)",
+    "Total de Goles": ">1.5 · 87.5% (7/8); <4.5 · 87.5% (7/8)",
+    "Intervalo de Goles": "1-4 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">9.5 · 87.5% (7/8)",
+    "Remates Visitante": ">10.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Man United +1.5 · 75% (6/8) · fuera de safe line",
+    "Ambos marcan": "Sí 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (7/8); Goles <4.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "E0-20270102-Arsenal-Ipswich",
+   "div": "E0",
+   "inicio": "2027-01-02T16:00:00+01:00",
+   "nota": "Muestra: H2H parcial (2). Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 16:00 · Arsenal (1º) vs Ipswich (20º)",
+    "Total de Goles": "<4.5 · 100% (2/2)",
+    "Intervalo de Goles": "1-4 goles · 100% (2/2)",
+    "Goles 1T": ">0.5 · 100% (2/2)",
+    "Remates Local": ">12.5 · 100% (2/2)",
+    "Remates Visitante": ">5.5 · 0% (0/2) · fuera de safe line",
+    "Handicap": "A favor de Arsenal -0.5 · 100% (2/2)",
+    "Ambos marcan": "No 100% (2/2)",
+    "mercado": "Goles <4.5 · 100% (2/2); Goles 1T >0.5 · 100% (2/2); Handicap A favor de Arsenal -0.5 · 100% (2/2); Ambos marcan No 100% (2/2)"
+   }
+  },
+  {
+   "id": "E0-20270102-Brentford-Crystal_Palace",
+   "div": "E0",
+   "inicio": "2027-01-02T16:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 16:00 · Brentford (6º) vs Crystal Palace (19º)",
+    "Total de Goles": ">1.5 · 100% (8/8); <4.5 · 100% (8/8)",
+    "Intervalo de Goles": "2-4 goles · 100% (8/8)",
+    "Goles 1T": ">0.5 · 62.5% (5/8) · fuera de safe line",
+    "Remates Local": ">8.5 · 87.5% (7/8)",
+    "Remates Visitante": ">9.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Crystal Palace +1.5 · 100% (8/8)",
+    "Ambos marcan": "Sí 87.5% (7/8)",
+    "mercado": "Goles >1.5 · 100% (8/8); Goles <4.5 · 100% (8/8); Córners >9.5 · 87.5% (7/8); Ambos marcan Sí 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "E0-20270102-Liverpool-Coventry",
+   "div": "E0",
+   "inicio": "2027-01-02T16:00:00+01:00",
+   "nota": "Muestra: Liga 5/5/5. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 16:00 · Liverpool (4º) vs Coventry (17º)",
+    "Total de Goles": ">1.5 · 87.5% (14/16); <4.5 · 87.5% (14/16)",
+    "Intervalo de Goles": "1-4 goles · 81.2% (13/16)",
+    "Goles 1T": ">0.5 · 87.5% (14/16)",
+    "Remates Local": ">16.5 · 87.5% (7/8)",
+    "Remates Visitante": ">7.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Liverpool +1.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 62.5% (10/16) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (14/16); Goles <4.5 · 87.5% (14/16); Goles 1T >0.5 · 87.5% (14/16); Córners >8.5 · 81.2% (13/16)"
+   }
+  },
+  {
+   "id": "E0-20270102-Nott'm_Forest-Fulham",
+   "div": "E0",
+   "inicio": "2027-01-02T16:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 16:00 · Nott'm Forest (13º) vs Fulham (18º)",
+    "Total de Goles": ">1.5 · 62.5% (5/8) · fuera de safe line",
+    "Intervalo de Goles": "1-5 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">7.5 · 87.5% (7/8)",
+    "Remates Visitante": ">10.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Fulham +0.5 · 87.5% (7/8)",
+    "Ambos marcan": "No 62.5% (5/8) · fuera de safe line",
+    "mercado": "Córners >6.5 · 87.5% (7/8); Handicap A favor de Fulham +0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "E0-20270102-Sunderland-Hull",
+   "div": "E0",
+   "inicio": "2027-01-02T16:00:00+01:00",
+   "nota": "Muestra: Liga 5/5/5. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 16:00 · Sunderland (16º) vs Hull (11º)",
+    "Total de Goles": "<4.5 · 87.5% (14/16)",
+    "Intervalo de Goles": "1-4 goles · 81.2% (13/16)",
+    "Goles 1T": ">0.5 · 87.5% (14/16)",
+    "Remates Local": ">5.5 · 87.5% (7/8)",
+    "Remates Visitante": ">5.5 · 75% (6/8) · fuera de safe line",
+    "Handicap": "A favor de Hull +1.5 · 87.5% (7/8)",
+    "Ambos marcan": "No 68.8% (11/16) · fuera de safe line",
+    "mercado": "Goles <4.5 · 87.5% (14/16); Goles 1T >0.5 · 87.5% (14/16)"
+   }
+  },
+  {
+   "id": "E0-20270102-Bournemouth-Aston_Villa",
+   "div": "E0",
+   "inicio": "2027-01-02T18:30:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "02/01 18:30 · Bournemouth (10º) vs Aston Villa (8º)",
+    "Total de Goles": ">1.5 · 87.5% (7/8); <4.5 · 100% (8/8)",
+    "Intervalo de Goles": "2-4 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">9.5 · 87.5% (7/8)",
+    "Remates Visitante": ">6.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Aston Villa +0.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 50% (4/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (7/8); Goles <4.5 · 100% (8/8); Goles 1T >0.5 · 87.5% (7/8); Córners >9.5 · 100% (8/8); Handicap A favor de Aston Villa +0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "E0-20270103-Chelsea-Newcastle",
+   "div": "E0",
+   "inicio": "2027-01-03T15:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "03/01 15:00 · Chelsea (7º) vs Newcastle (9º)",
+    "Total de Goles": ">1.5 · 75% (6/8) · fuera de safe line",
+    "Intervalo de Goles": "1-5 goles · 100% (8/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">6.5 · 87.5% (7/8)",
+    "Remates Visitante": ">9.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Newcastle +1.5 · 100% (8/8)",
+    "Ambos marcan": "Sí 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles 1T >0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "E0-20270103-Man_City-Tottenham",
+   "div": "E0",
+   "inicio": "2027-01-03T17:30:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Premier League",
+    "Hora y Partido": "03/01 17:30 · Man City (2º) vs Tottenham (12º)",
+    "Total de Goles": ">1.5 · 75% (6/8) · fuera de safe line",
+    "Intervalo de Goles": "1-6 goles · 100% (8/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">9.5 · 87.5% (7/8)",
+    "Remates Visitante": ">8.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Man City +1.5 · 75% (6/8) · fuera de safe line",
+    "Ambos marcan": "No 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles 1T >0.5 · 87.5% (7/8); Córners >8.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "SP1-20270102-Vallecano-Ath_Madrid",
+   "div": "SP1",
+   "inicio": "2027-01-02T14:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "02/01 14:00 · Vallecano (11º) vs Ath Madrid (3º)",
+    "Total de Goles": ">1.5 · 100% (8/8)",
+    "Intervalo de Goles": "2-5 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 100% (8/8)",
+    "Remates Local": ">9.5 · 87.5% (7/8)",
+    "Remates Visitante": ">8.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Ath Madrid +0.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 100% (8/8); Goles 1T >0.5 · 100% (8/8); Córners >6.5 · 100% (8/8); Handicap A favor de Ath Madrid +0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "SP1-20270102-Levante-Valencia",
+   "div": "SP1",
+   "inicio": "2027-01-02T16:15:00+01:00",
+   "nota": "Muestra: H2H parcial (2). Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "02/01 16:15 · Levante (18º) vs Valencia (15º)",
+    "Total de Goles": "<2.5 · 100% (2/2)",
+    "Intervalo de Goles": "1-2 goles · 100% (2/2)",
+    "Goles 1T": ">0.5 · 0% (0/2) · fuera de safe line",
+    "Remates Local": ">7.5 · 100% (2/2)",
+    "Remates Visitante": ">5.5 · 50% (1/2) · fuera de safe line",
+    "Handicap": "A favor de Valencia -0.5 · 100% (2/2)",
+    "Ambos marcan": "No 100% (2/2)",
+    "mercado": "Goles <2.5 · 100% (2/2); Handicap A favor de Valencia -0.5 · 100% (2/2); Ambos marcan No 100% (2/2)"
+   }
+  },
+  {
+   "id": "SP1-20270102-Sociedad-Osasuna",
+   "div": "SP1",
+   "inicio": "2027-01-02T18:30:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "02/01 18:30 · Sociedad (8º) vs Osasuna (14º)",
+    "Total de Goles": ">1.5 · 87.5% (7/8); <4.5 · 100% (8/8)",
+    "Intervalo de Goles": "2-4 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">11.5 · 87.5% (7/8)",
+    "Remates Visitante": ">8.5 · 100% (8/8)",
+    "Handicap": "A favor de Sociedad +1.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 50% (4/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (7/8); Goles <4.5 · 100% (8/8); Goles 1T >0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "SP1-20270102-Espanol-Barcelona",
+   "div": "SP1",
+   "inicio": "2027-01-02T21:00:00+01:00",
+   "nota": "Muestra: H2H parcial (6). Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "02/01 21:00 · Espanol (10º) vs Barcelona (1º)",
+    "Total de Goles": ">1.5 · 100% (6/6)",
+    "Intervalo de Goles": "2-5 goles · 83.3% (5/6)",
+    "Goles 1T": ">0.5 · 66.7% (4/6) · fuera de safe line",
+    "Remates Local": ">8.5 · 83.3% (5/6)",
+    "Remates Visitante": ">13.5 · 83.3% (5/6)",
+    "Handicap": "A favor de Barcelona -1.5 · 83.3% (5/6)",
+    "Ambos marcan": "Sí 66.7% (4/6) · fuera de safe line",
+    "mercado": "Goles >1.5 · 100% (6/6); Córners >6.5 · 83.3% (5/6); Handicap A favor de Barcelona -1.5 · 83.3% (5/6)"
+   }
+  },
+  {
+   "id": "SP1-20270103-Villarreal-Sevilla",
+   "div": "SP1",
+   "inicio": "2027-01-03T14:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "03/01 14:00 · Villarreal (7º) vs Sevilla (5º)",
+    "Total de Goles": ">1.5 · 100% (8/8)",
+    "Intervalo de Goles": "2-5 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">5.5 · 87.5% (7/8)",
+    "Remates Visitante": ">11.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Villarreal +1.5 · 100% (8/8)",
+    "Ambos marcan": "Sí 100% (8/8)",
+    "mercado": "Goles >1.5 · 100% (8/8); Goles 1T >0.5 · 87.5% (7/8); Córners >7.5 · 87.5% (7/8); Ambos marcan Sí 100% (8/8)"
+   }
+  },
+  {
+   "id": "SP1-20270103-Real_Madrid-Getafe",
+   "div": "SP1",
+   "inicio": "2027-01-03T16:15:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "03/01 16:15 · Real Madrid (2º) vs Getafe (16º)",
+    "Total de Goles": "<2.5 · 87.5% (7/8)",
+    "Intervalo de Goles": "1-2 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">13.5 · 87.5% (7/8)",
+    "Remates Visitante": ">6.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Real Madrid -0.5 · 87.5% (7/8)",
+    "Ambos marcan": "No 87.5% (7/8)",
+    "mercado": "Goles <2.5 · 87.5% (7/8); Handicap A favor de Real Madrid -0.5 · 87.5% (7/8); Ambos marcan No 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "SP1-20270103-Malaga-Elche",
+   "div": "SP1",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "nota": "Muestra: Liga 5/5/5. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "03/01 18:30 · Malaga (20º) vs Elche (19º)",
+    "Total de Goles": ">1.5 · 80% (12/15)",
+    "Intervalo de Goles": "2-7 goles · 80% (12/15)",
+    "Goles 1T": ">0.5 · 73.3% (11/15) · fuera de safe line",
+    "Remates Local": ">6.5 · 87.5% (7/8)",
+    "Remates Visitante": ">6.5 · 85.7% (6/7)",
+    "Handicap": "A favor de Elche +1.5 · 71.4% (5/7) · fuera de safe line",
+    "Ambos marcan": "Sí 53.3% (8/15) · fuera de safe line",
+    "mercado": "Goles >1.5 · 80% (12/15)"
+   }
+  },
+  {
+   "id": "SP1-20270103-Santander-Ath_Bilbao",
+   "div": "SP1",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "nota": "Muestra: Liga 5/5/5. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "03/01 18:30 · Santander (12º) vs Ath Bilbao (6º)",
+    "Total de Goles": ">1.5 · 87.5% (14/16); <4.5 · 87.5% (14/16)",
+    "Intervalo de Goles": "1-4 goles · 81.2% (13/16)",
+    "Goles 1T": ">0.5 · 68.8% (11/16) · fuera de safe line",
+    "Remates Local": ">9.5 · 87.5% (7/8)",
+    "Remates Visitante": ">14.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Ath Bilbao +1.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 75% (12/16) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (14/16); Goles <4.5 · 87.5% (14/16); Córners >8.5 · 81.2% (13/16)"
+   }
+  },
+  {
+   "id": "SP1-20270103-Celta-La_Coruna",
+   "div": "SP1",
+   "inicio": "2027-01-03T21:00:00+01:00",
+   "nota": "Muestra: Liga 5/5/5. Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "03/01 21:00 · Celta (17º) vs La Coruna (13º)",
+    "Total de Goles": "<4.5 · 81.2% (13/16)",
+    "Intervalo de Goles": "0-4 goles · 81.2% (13/16)",
+    "Goles 1T": ">0.5 · 68.8% (11/16) · fuera de safe line",
+    "Remates Local": ">7.5 · 87.5% (7/8)",
+    "Remates Visitante": ">5.5 · 75% (6/8) · fuera de safe line",
+    "Handicap": "A favor de Celta +1.5 · 75% (6/8) · fuera de safe line",
+    "Ambos marcan": "Sí 62.5% (10/16) · fuera de safe line",
+    "mercado": "Goles <4.5 · 81.2% (13/16); Córners >6.5 · 81.2% (13/16)"
+   }
+  },
+  {
+   "id": "SP1-20270104-Betis-Alaves",
+   "div": "SP1",
+   "inicio": "2027-01-04T21:00:00+01:00",
+   "nota": "Muestra: H2H parcial (6). Bajas: N/D",
+   "fila": {
+    "Competición": "LaLiga",
+    "Hora y Partido": "04/01 21:00 · Betis (4º) vs Alaves (9º)",
+    "Total de Goles": "<3.5 · 83.3% (5/6)",
+    "Intervalo de Goles": "0-3 goles · 83.3% (5/6)",
+    "Goles 1T": ">0.5 · 66.7% (4/6) · fuera de safe line",
+    "Remates Local": ">6.5 · 83.3% (5/6)",
+    "Remates Visitante": ">8.5 · 83.3% (5/6)",
+    "Handicap": "A favor de Alaves +0.5 · 83.3% (5/6)",
+    "Ambos marcan": "Sí 50% (3/6) · fuera de safe line",
+    "mercado": "Goles <3.5 · 83.3% (5/6); Córners >6.5 · 83.3% (5/6); Handicap A favor de Alaves +0.5 · 83.3% (5/6)"
+   }
+  },
+  {
+   "id": "I1-20270102-Cagliari-Genoa",
+   "div": "I1",
+   "inicio": "2027-01-02T12:30:00+01:00",
+   "nota": "Muestra: H2H parcial (6). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "02/01 12:30 · Cagliari (13º) vs Genoa (14º)",
+    "Total de Goles": ">2.5 · 83.3% (5/6); <4.5 · 83.3% (5/6)",
+    "Intervalo de Goles": "2-4 goles · 83.3% (5/6)",
+    "Goles 1T": ">0.5 · 83.3% (5/6)",
+    "Remates Local": ">10.5 · 83.3% (5/6)",
+    "Remates Visitante": ">7.5 · 100% (6/6)",
+    "Handicap": "A favor de Genoa +0.5 · 83.3% (5/6)",
+    "Ambos marcan": "Sí 66.7% (4/6) · fuera de safe line",
+    "mercado": "Goles >2.5 · 83.3% (5/6); Goles <4.5 · 83.3% (5/6); Goles 1T >0.5 · 83.3% (5/6); Handicap A favor de Genoa +0.5 · 83.3% (5/6)"
+   }
+  },
+  {
+   "id": "I1-20270102-Fiorentina-Lazio",
+   "div": "I1",
+   "inicio": "2027-01-02T15:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "02/01 15:00 · Fiorentina (17º) vs Lazio (1º)",
+    "Total de Goles": "<4.5 · 100% (8/8)",
+    "Intervalo de Goles": "1-4 goles · 100% (8/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">7.5 · 87.5% (7/8)",
+    "Remates Visitante": ">9.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Lazio +1.5 · 100% (8/8)",
+    "Ambos marcan": "Sí 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles <4.5 · 100% (8/8); Córners >6.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "I1-20270102-Torino-Venezia",
+   "div": "I1",
+   "inicio": "2027-01-02T15:00:00+01:00",
+   "nota": "Muestra: H2H parcial (2). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "02/01 15:00 · Torino (11º) vs Venezia (19º)",
+    "Total de Goles": "<2.5 · 100% (2/2)",
+    "Intervalo de Goles": "1-2 goles · 100% (2/2)",
+    "Goles 1T": ">0.5 · 50% (1/2) · fuera de safe line",
+    "Remates Local": ">11.5 · 100% (2/2)",
+    "Remates Visitante": ">6.5 · 100% (2/2)",
+    "Handicap": "A favor de Torino +0.5 · 100% (2/2)",
+    "Ambos marcan": "Sí 50% (1/2) · fuera de safe line",
+    "mercado": "Goles <2.5 · 100% (2/2); Handicap A favor de Torino +0.5 · 100% (2/2)"
+   }
+  },
+  {
+   "id": "I1-20270102-Roma-Frosinone",
+   "div": "I1",
+   "inicio": "2027-01-02T18:00:00+01:00",
+   "nota": "Muestra: H2H parcial (2). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "02/01 18:00 · Roma (4º) vs Frosinone (7º)",
+    "Total de Goles": ">1.5 · 100% (2/2); <3.5 · 100% (2/2)",
+    "Intervalo de Goles": "2-3 goles · 100% (2/2)",
+    "Goles 1T": ">0.5 · 100% (2/2)",
+    "Remates Local": ">10.5 · 100% (2/2)",
+    "Remates Visitante": ">7.5 · 100% (2/2)",
+    "Handicap": "A favor de Roma -1.5 · 100% (2/2)",
+    "Ambos marcan": "No 100% (2/2)",
+    "mercado": "Goles >1.5 · 100% (2/2); Goles <3.5 · 100% (2/2); Goles 1T >0.5 · 100% (2/2); Córners >9.5 · 100% (2/2); Handicap A favor de Roma -1.5 · 100% (2/2); Ambos marcan No 100% (2/2)"
+   }
+  },
+  {
+   "id": "I1-20270102-Monza-Milan",
+   "div": "I1",
+   "inicio": "2027-01-02T20:45:00+01:00",
+   "nota": "Muestra: H2H parcial (6). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "02/01 20:45 · Monza (12º) vs Milan (3º)",
+    "Total de Goles": ">1.5 · 66.7% (4/6) · fuera de safe line",
+    "Intervalo de Goles": "1-5 goles · 83.3% (5/6)",
+    "Goles 1T": ">0.5 · 83.3% (5/6)",
+    "Remates Local": ">10.5 · 83.3% (5/6)",
+    "Remates Visitante": ">13.5 · 83.3% (5/6)",
+    "Handicap": "A favor de Milan -0.5 · 83.3% (5/6)",
+    "Ambos marcan": "No 66.7% (4/6) · fuera de safe line",
+    "mercado": "Goles 1T >0.5 · 83.3% (5/6); Córners >7.5 · 83.3% (5/6); Handicap A favor de Milan -0.5 · 83.3% (5/6)"
+   }
+  },
+  {
+   "id": "I1-20270103-Inter-Sassuolo",
+   "div": "I1",
+   "inicio": "2027-01-03T12:30:00+01:00",
+   "nota": "Muestra: H2H parcial (6). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "03/01 12:30 · Inter (2º) vs Sassuolo (15º)",
+    "Total de Goles": ">2.5 · 83.3% (5/6)",
+    "Intervalo de Goles": "3-6 goles · 83.3% (5/6)",
+    "Goles 1T": ">0.5 · 100% (6/6)",
+    "Remates Local": ">12.5 · 83.3% (5/6)",
+    "Remates Visitante": ">6.5 · 83.3% (5/6)",
+    "Handicap": "A favor de Inter +1.5 · 100% (6/6)",
+    "Ambos marcan": "Sí 66.7% (4/6) · fuera de safe line",
+    "mercado": "Goles >2.5 · 83.3% (5/6); Goles 1T >0.5 · 100% (6/6); Córners >6.5 · 83.3% (5/6)"
+   }
+  },
+  {
+   "id": "I1-20270103-Como-Lecce",
+   "div": "I1",
+   "inicio": "2027-01-03T15:00:00+01:00",
+   "nota": "Muestra: H2H parcial (4). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "03/01 15:00 · Como (5º) vs Lecce (16º)",
+    "Total de Goles": ">1.5 · 100% (4/4); <4.5 · 100% (4/4)",
+    "Intervalo de Goles": "2-4 goles · 100% (4/4)",
+    "Goles 1T": ">0.5 · 75% (3/4) · fuera de safe line",
+    "Remates Local": ">10.5 · 100% (4/4)",
+    "Remates Visitante": ">5.5 · 75% (3/4) · fuera de safe line",
+    "Handicap": "A favor de Como -1.5 · 100% (4/4)",
+    "Ambos marcan": "No 75% (3/4) · fuera de safe line",
+    "mercado": "Goles >1.5 · 100% (4/4); Goles <4.5 · 100% (4/4); Handicap A favor de Como -1.5 · 100% (4/4)"
+   }
+  },
+  {
+   "id": "I1-20270103-Udinese-Atalanta",
+   "div": "I1",
+   "inicio": "2027-01-03T15:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "03/01 15:00 · Udinese (18º) vs Atalanta (9º)",
+    "Total de Goles": "<4.5 · 100% (8/8)",
+    "Intervalo de Goles": "0-4 goles · 100% (8/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">7.5 · 87.5% (7/8)",
+    "Remates Visitante": ">5.5 · 75% (6/8) · fuera de safe line",
+    "Handicap": "A favor de Atalanta +0.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 50% (4/8) · fuera de safe line",
+    "mercado": "Goles <4.5 · 100% (8/8); Córners >7.5 · 100% (8/8); Handicap A favor de Atalanta +0.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "I1-20270103-Parma-Napoli",
+   "div": "I1",
+   "inicio": "2027-01-03T18:00:00+01:00",
+   "nota": "Muestra: H2H parcial (4). Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "03/01 18:00 · Parma (20º) vs Napoli (10º)",
+    "Total de Goles": "<3.5 · 100% (4/4)",
+    "Intervalo de Goles": "0-3 goles · 100% (4/4)",
+    "Goles 1T": ">0.5 · 50% (2/4) · fuera de safe line",
+    "Remates Local": ">5.5 · 50% (2/4) · fuera de safe line",
+    "Remates Visitante": ">6.5 · 100% (4/4)",
+    "Handicap": "A favor de Napoli +0.5 · 100% (4/4)",
+    "Ambos marcan": "Sí 50% (2/4) · fuera de safe line",
+    "mercado": "Goles <3.5 · 100% (4/4); Handicap A favor de Napoli +0.5 · 100% (4/4)"
+   }
+  },
+  {
+   "id": "I1-20270103-Bologna-Juventus",
+   "div": "I1",
+   "inicio": "2027-01-03T20:45:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Serie A",
+    "Hora y Partido": "03/01 20:45 · Bologna (8º) vs Juventus (6º)",
+    "Total de Goles": ">1.5 · 87.5% (7/8); <4.5 · 87.5% (7/8)",
+    "Intervalo de Goles": "1-4 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 87.5% (7/8)",
+    "Remates Local": ">8.5 · 87.5% (7/8)",
+    "Remates Visitante": ">9.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Juventus +0.5 · 100% (8/8)",
+    "Ambos marcan": "Sí 62.5% (5/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (7/8); Goles <4.5 · 87.5% (7/8); Goles 1T >0.5 · 87.5% (7/8); Handicap A favor de Juventus +0.5 · 100% (8/8)"
+   }
+  },
+  {
+   "id": "F1-20270102-Brest-Marseille",
+   "div": "F1",
+   "inicio": "2027-01-02T17:00:00+01:00",
+   "nota": "Muestra: H2H 4+4. Bajas: N/D",
+   "fila": {
+    "Competición": "Ligue 1",
+    "Hora y Partido": "02/01 17:00 · Brest (9º) vs Marseille (2º)",
+    "Total de Goles": ">1.5 · 87.5% (7/8)",
+    "Intervalo de Goles": "1-5 goles · 87.5% (7/8)",
+    "Goles 1T": ">0.5 · 75% (6/8) · fuera de safe line",
+    "Remates Local": ">6.5 · 87.5% (7/8)",
+    "Remates Visitante": ">6.5 · 87.5% (7/8)",
+    "Handicap": "A favor de Marseille +1.5 · 87.5% (7/8)",
+    "Ambos marcan": "Sí 50% (4/8) · fuera de safe line",
+    "mercado": "Goles >1.5 · 87.5% (7/8)"
+   }
+  },
+  {
+   "id": "F1-20270102-Lorient-Auxerre",
+   "div": "F1",
+   "inicio": "2027-01-02T21:00:00+01:00",
+   "nota": "Muestra: H2H parcial (4). Bajas: N/D",
+   "fila": {
+    "Competición": "Ligue 1",
+    "Hora y Partido": "02/01 21:00 · Lorient (8º) vs Auxerre (16º)",
+    "Total de Goles": "<4.5 · 100% (4/4)",
+    "Intervalo de Goles": "1-4 goles · 100% (4/4)",
+    "Goles 1T": ">0.5 · 50% (2/4) · fuera de safe line",
+    "Remates Local": ">11.5 · 100% (4/4)",
+    "Remates Visitante": ">6.5 · 100% (4/4)",
+    "Handicap": "A favor de Lorient +1.5 · 100% (4/4)",
+    "Ambos marcan": "Sí 50% (2/4) · fuera de safe line",
+    "mercado": "Goles <4.5 · 100% (4/4); Córners >8.5 · 100% (4/4)"
+   }
+  }
+ ]
+}
